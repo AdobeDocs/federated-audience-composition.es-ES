@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: cff08ca99aa0f02eb593ae2891bc43a42c8fdc0e
 workflow-type: tm+mt
-source-wordcount: '406'
-ht-degree: 100%
+source-wordcount: '397'
+ht-degree: 97%
 ---
 # Requisitos previos y protecciones {#fac-access}
 
@@ -50,7 +50,7 @@ Puede aprender a crear una conexión con estos sistemas en la [información gene
 
 ## Zonas protegidas
 
-Al adquirir la Composición de público federado, tiene derecho a dos zonas protegidas. Para cualquier solicitud de aprovisionamiento de zona protegida adicional, póngase en contacto con su representante de Adobe.
+Al adquirir Federated Audience Composition, tiene derecho a cinco zonas protegidas. Para cualquier solicitud de aprovisionamiento de zona protegida adicional, póngase en contacto con su representante de Adobe.
 
 Para ver la lista de las zonas protegidas de composición de público federado activas, siga los pasos que se indican a continuación:
 

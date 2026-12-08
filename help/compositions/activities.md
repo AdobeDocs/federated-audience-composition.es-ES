@@ -428,7 +428,7 @@ Después de agregar las asignaciones, puede seleccionar la identidad principal y
 
 Además, puede establecer la caducidad de los datos de la audiencia. La caducidad de los datos determina el número de días después de los cuales caducará la pertenencia a la audiencia. La caducidad de los datos puede variar entre 1 y 3650 días (10 años). De forma predeterminada, este valor se establece en 30.
 
-Después de guardar una audiencia, puede utilizar la API de Audiencias externas para actualizar las propiedades de la audiencia externa, incluida la ampliación de su fecha de caducidad de datos. Ampliar la fecha de caducidad para conservar los datos de audiencia más allá de la fecha de caducidad actual. Para obtener más información, consulte [actualizar una audiencia externa](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#update-audience) y [ampliar la caducidad de los datos para una audiencia externa](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
+Después de guardar una audiencia, puede utilizar la API de Audiencias externas para actualizar las propiedades de la audiencia externa, incluida la ampliación de su fecha de caducidad de datos. Ampliar la fecha de caducidad para conservar los datos de audiencia más allá de la fecha de caducidad actual. Para obtener más información, consulte [actualizar una audiencia externa](https://experienceleague.adobe.com/es/docs/experience-platform/segmentation/api/external-audiences#update-audience) y [ampliar la caducidad de los datos para una audiencia externa](https://experienceleague.adobe.com/es/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
 
 +++
 
@@ -517,7 +517,7 @@ Esta actividad se utiliza para enriquecer esquemas mediante la introducción de 
 
 >[!IMPORTANT]
 >
->Si el conjunto de datos seleccionado **no** tiene habilitada la actualización, los datos se **reemplazarán**. Para obtener información sobre cómo habilitar la actualización para los conjuntos de datos, lea la [guía de actualización de habilitación](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/enable-upsert).
+>Si el conjunto de datos seleccionado **no** tiene habilitada la actualización, los datos se **reemplazarán**. Para obtener información sobre cómo habilitar la actualización para los conjuntos de datos, lea la [guía de actualización de habilitación](https://experienceleague.adobe.com/es/docs/experience-platform/catalog/datasets/enable-upsert).
 
 Después de agregar la actividad **[!UICONTROL Guardar campos]** a la composición, puede asignar una etiqueta a la actividad y seleccionar el esquema de Adobe Experience Platform que desee utilizar. El esquema puede ser estándar o relacional.
 

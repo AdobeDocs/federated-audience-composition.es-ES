@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/SWOFxsQrWwsWdyiaxZP2H3XuX-E0PfRu2C5zZtX
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: 5e66aa3192f15062517a2398f87212c7e7c94622
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 100%
+source-wordcount: '388'
+ht-degree: 84%
 ---
 # Trabajar con públicos {#gs-audiences}
 
@@ -27,6 +27,16 @@ Los públicos creados con la Composición de datos federados de Adobe incluyen t
 Después de ejecutar la composición, el público resultante se guarda en Adobe Experience Platform como público externo y está disponible en Adobe Real-Time Customer Data Platform o Adobe Journey Optimizer.
 
 Puede activar estos públicos en cualquier destino admitido por Adobe Experience Platform. Aprenda a trabajar con destinos en [Adobe Experience Platform](https://experienceleague.adobe.com/es/docs/experience-platform/destinations/home){target="_blank"}
+
+>[!IMPORTANT]
+>
+>Antes de crear una audiencia con Composición de audiencia federada, asegúrese de que los datos de origen del almacén de datos cumplan los requisitos de higiene de los datos. Los caracteres no admitidos en los datos de origen pueden provocar errores en la creación de audiencias en Audience Portal.
+>
+>Algunos ejemplos de caracteres no admitidos son:
+>* Barra invertida (`\`)
+>* Comilla doble (`"`) dentro de un valor
+>* Comilla doble seguida de una coma (`"",`), por ejemplo: `""Nation Wide Financial"", Investment`
+>* Caracteres de control como `\u0000` y `\u0002`
 
 >[!NOTE]
 >

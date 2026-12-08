@@ -7,9 +7,9 @@ TQID: https://experienceleague.adobe.com/hyCx0law7owYRhatvfX4o9OJQkd0pYEaj47iLi5
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 062f7f55aafbbe5999c1a0d31ddea542f9b4b75d
+source-git-commit: 77c68f4582cea830886d74a9834a73690a7f377e
 workflow-type: tm+mt
-source-wordcount: '5480'
+source-wordcount: '5559'
 ht-degree: 37%
 ---
 # Información general sobre las actividades
@@ -241,7 +241,7 @@ La actividad **Deduplication** elimina cualquier resultado duplicado de la audie
 >
 >Si tiene varias transiciones de entrada, primero tendrá que seleccionar el **conjunto principal** en el menú desplegable.
 
-Después de agregar una actividad **Deduplication**, puede elegir los campos para identificar duplicados. Seleccione **Agregar atributo** para identificar los campos en los que pueden producirse duplicados.
+Después de agregar una actividad **Deduplication**, puede elegir los campos para identificar duplicados. Select **Agregue el atributo** para identificar los campos en los que pueden producirse duplicados.
 
 ![](./assets/activities/deduplication.png)
 
@@ -376,7 +376,7 @@ Después de elegir **condiciones de reconciliación avanzadas**, seleccione **Cr
 
 >[!ENDTABS]
 
-También puede filtrar los datos reconciliados. Seleccione **Crear filtro** para crear una condición personalizada mediante Query Modeler. Para obtener más información sobre cómo usar Query Modeler, lea la [descripción general de Query Modeler](../query/home.md)
+También puede filtrar los datos reconciliados. Select **Crear filtro** para crear una condición personalizada usando Query Modeler. Para obtener más información sobre cómo usar Query Modeler, lea la [descripción general de Query Modeler](../query/home.md)
 
 +++
 
@@ -422,11 +422,13 @@ Después de agregar la actividad **Guardar audiencia** a la composición, puede 
 
 ![](./assets/activities/save-audience.png){zoomable="yes" width="30%"}
 
-Ahora puede especificar las asignaciones para seleccionar qué campos desea transferir a la audiencia recién creada. Seleccione **Agregar asignación de audiencia** y elija los campos de audiencia de origen y destino, repitiéndolos tantas veces como sea necesario.
+Ahora puede especificar las asignaciones para seleccionar qué campos desea transferir a la audiencia recién creada. Select **Agregue la asignación de audiencias** y elija los campos de audiencia de origen y destino, repitiéndolos tantas veces como sea necesario.
 
 Después de agregar las asignaciones, puede seleccionar la identidad principal y el área de nombres para identificar los perfiles de destino en la base de datos. El campo de identidad principal se utiliza para identificar los perfiles, mientras que el área de nombres de identidad actúa como una clave para identificar la identidad.
 
 Además, puede establecer la caducidad de los datos de la audiencia. La caducidad de los datos determina el número de días después de los cuales caducará la pertenencia a la audiencia. La caducidad de los datos puede variar entre 1 y 3650 días (10 años). De forma predeterminada, este valor se establece en 30.
+
+Después de guardar una audiencia, puede utilizar la API de Audiencias externas para actualizar las propiedades de la audiencia externa, incluida la ampliación de su fecha de caducidad de datos. Ampliar la fecha de caducidad para conservar los datos de audiencia más allá de la fecha de caducidad actual. Para obtener más información, consulte [actualizar una audiencia externa](https://experienceleague.adobe.com/es/docs/experience-platform/segmentation/api/external-audiences#update-audience) y [ampliar la caducidad de los datos para una audiencia externa](https://experienceleague.adobe.com/es/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
 
 +++
 
@@ -529,7 +531,7 @@ Si selecciona un esquema estándar, deberá elegir el conjunto de datos en el qu
 
 ![La sección Seleccionar conjunto de datos está resaltada.](/help/compositions/assets/activities/enrich-fields/select-dataset-standard.png){width="300" zoomable="yes"}
 
-Después de seleccionar el conjunto de datos, puede ver el campo de identidad principal que se utilizará para identificar perfiles en la base de datos. Sin embargo, deberá asignar los campos principal y obligatorio. Seleccione **[!UICONTROL Agregar campos]** y especifique el campo **[!UICONTROL Source]** (datos externos) y el campo **[!UICONTROL Destination]** (campo de esquema) para cada atributo que desee asignar.
+Después de seleccionar el conjunto de datos, puede ver el campo de identidad principal que se utilizará para identificar perfiles en la base de datos. Sin embargo, deberá asignar los campos principal y obligatorio. Select **[!UICONTROL Agregue campos]** y especifique el campo **[!UICONTROL Source]** (datos externos) y el campo **[!UICONTROL Destination]** (campo de esquema) para cada atributo que desee asignar.
 
 ![Se resaltan el botón Agregar campos y la sección de asignación de campos.](/help/compositions/assets/activities/enrich-fields/specify-mapping-standard.png){width="300" zoomable="yes"}
 
@@ -550,7 +552,7 @@ Si selecciona un esquema relacional, deberá elegir el conjunto de datos en el q
 
 ![La sección Seleccionar conjunto de datos está resaltada.](/help/compositions/assets/activities/enrich-fields/select-dataset-relational.png){width="300" zoomable="yes"}
 
-Después de seleccionar el conjunto de datos, puede ver la clave principal y el descriptor de versión de la base de datos.  Sin embargo, debe asignar la clave principal y los campos obligatorios. Seleccione **[!UICONTROL Agregar campo]s** y especifique el campo **[!UICONTROL Source]** (datos externos) y el campo **[!UICONTROL Destination]** (campo de esquema) para cada atributo que desee asignar.
+Después de seleccionar el conjunto de datos, puede ver la clave principal y el descriptor de versión de la base de datos.  Sin embargo, debe asignar la clave principal y los campos obligatorios. Select **[!UICONTROL Agregue el campo]s** y especifique el campo **[!UICONTROL Source]** (datos externos) y el campo **[!UICONTROL Destination]** (campo de esquema) para cada atributo que desee asignar.
 
 ![Se resaltan el botón Agregar campos y la sección de asignación de campos.](/help/compositions/assets/activities/enrich-fields/specify-mapping-relational.png){width="300" zoomable="yes"}
 
@@ -619,7 +621,7 @@ La actividad **Split** separa la población entrante en varias partes, según lo
 >
 >Antes de ejecutar la composición, asegúrese de haber ordenado los subconjuntos en el orden en que desea que se ejecuten las divisiones.
 
-Después de agregar la actividad **Split** a la composición, ahora puede determinar cómo subestablecer la audiencia. Seleccione **Agregar segmento** para crear sus diferentes rutas de ramificación.
+Después de agregar la actividad **Split** a la composición, ahora puede determinar cómo subestablecer la audiencia. Select **Agregar segmento** para crear sus diferentes rutas de ramificación.
 
 Ahora puede proporcionar detalles para cada una de estas subrutas. Puede asignar un nombre a la subruta y especificar las condiciones de filtro. Para crear una condición de filtrado, seleccione **Crear filtro** y configure la regla de filtrado con Query Modeler. Para obtener más información sobre cómo usar Query Modeler, lea la [descripción general de Query Modeler](../query/home.md).
 

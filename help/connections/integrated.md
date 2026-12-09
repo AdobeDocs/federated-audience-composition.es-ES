@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: 10dcdd07bea2a69db4f2413faa7979d3c58de318
 workflow-type: tm+mt
-source-wordcount: '4385'
+source-wordcount: '4460'
 ht-degree: 7%
 ---
 # Creación de conexiones en la interfaz de usuario de Experience Platform
@@ -71,7 +71,7 @@ Para trabajar con la base de datos federada y Adobe Experience Platform, primero
 
 Para crear una conexión, seleccione **[!UICONTROL Orígenes]** en la sección **[!UICONTROL Conexiones]**.
 
-Aparecerá el catálogo de orígenes. Seleccione **[!UICONTROL Datos federados]** para ver la lista de bases de datos federadas disponibles para su organización.
+Aparecerá el catálogo de orígenes. Select **[!UICONTROL Datos federados]** para ver la lista de bases de datos federadas disponibles para su organización.
 
 ![La sección de datos federados del catálogo de orígenes está resaltada.](/help/connections/assets/integrated/federated-data-sources.png)
 
@@ -143,7 +143,7 @@ Antes de configurar la autenticación de entidad de seguridad de servicio, tenga
 
 +++
 
-En el portal de Azure, primero debe crear un nuevo registro de aplicación. Seleccione **Registrar** después de asignar un nombre único a la aplicación. Aparecerá la página **Información general**. Asegúrese de anotar los valores de **ID de aplicación (cliente)** y **ID de directorio (inquilino)**.
+En el portal de Azure, primero debe crear un nuevo registro de aplicación. Select **Register** después de asignar un nombre único a la aplicación. Aparecerá la página **Información general**. Asegúrese de anotar los valores de **ID de aplicación (cliente)** y **ID de directorio (inquilino)**.
 
 ![El identificador de aplicación (cliente) de la página de información general está resaltado.](/help/connections/assets/home/azure-client-id.png)
 
@@ -229,6 +229,7 @@ Si selecciona **[!UICONTROL Autenticación básica]**, puede agregar la siguient
 | Campo | Descripción |
 | ----- | ----------- |
 | Cuenta de servicio | La dirección de correo electrónico de su cuenta de servicio. Para obtener más información, lea la [documentación de la cuenta de Google Cloud Service](https://cloud.google.com/iam/docs/service-accounts-create){target="_blank"}. |
+| Ruta de archivo clave | Pegue el contenido JSON completo del archivo de clave de cuenta del servicio en la nube de Google exactamente como se descarga desde Google Cloud. Incluya todo el objeto JSON, desde la llave de apertura (`{`) hasta la llave de cierre (`}`).<br><br>**Importante:** El campo **Ruta de acceso del archivo de clave** espera el contenido JSON completo del archivo de clave de cuenta de servicio, no una ruta de acceso de archivo. No introduzca una ruta de archivo, contenido JSON parcial o una versión modificada del archivo de clave. |
 
 Si selecciona **[!UICONTROL Código de autorización de OAuth2]**, puede agregar la siguiente información de inicio de sesión:
 
@@ -242,7 +243,7 @@ Si selecciona **[!UICONTROL Código de autorización de OAuth2]**, puede agregar
 | Secreto del cliente | El secreto de cliente del proyecto de Google BigQuery. Este campo actúa como una contraseña para el proyecto. |
 | Ámbito del acceso | Información previamente rellenada que enumera los ámbitos para los que está autorizado el token de OAuth dentro de los recursos de Google Cloud. |
 
-Seleccione **[!UICONTROL Iniciar sesión]** para finalizar su autenticación.
+Select **[!UICONTROL Inicia sesión]** para finalizar tu autenticación.
 
 Si selecciona **[!UICONTROL WIF]**, **no** necesita proporcionar información de inicio de sesión. Sin embargo, **debe** agregar la configuración de la biblioteca de cliente como la **[!UICONTROL ruta del archivo de configuración]**. Para obtener más información sobre la configuración de la biblioteca de cliente, lea la [sección de configuración de Google BigQuery (Workload Identity Federation)](#wif-configuration).
 
@@ -339,7 +340,7 @@ Si selecciona **[!UICONTROL Código de autorización de OAuth2]**, puede agregar
 | ID de cliente | El ID del cliente del proyecto de Snowflake. Este campo actúa como un nombre de usuario para el proyecto. |
 | Secreto del cliente | Secreto de cliente del proyecto de Snowflake. Este campo actúa como una contraseña para el proyecto. |
 
-Seleccione **[!UICONTROL Iniciar sesión]** para finalizar su autenticación.
+Select **[!UICONTROL Inicia sesión]** para finalizar tu autenticación.
 
 Después de introducir los detalles de inicio de sesión, puede añadir los siguientes detalles:
 
@@ -468,7 +469,7 @@ Antes de configurar Google Cloud Platform, necesitará los siguientes valores:
 
 En Google Cloud Console, cree un **Grupo de identidad de carga de trabajo** en la **sección IAM y administración**. Esto permite organizar y administrar las identidades externas.
 
-Seleccione **Agregar proveedor** para crear un proveedor de identidad. Esto configura una confianza unidireccional entre el proveedor de identidad en Google Cloud y el grupo de identidad del trabajador al proporcionar los metadatos relevantes sobre el proveedor.
+Select **Agregar proveedor** para crear un proveedor de identidad. Esto configura una confianza unidireccional entre el proveedor de identidad en Google Cloud y el grupo de identidad del trabajador al proporcionar los metadatos relevantes sobre el proveedor.
 
 ![El botón Agregar proveedor está resaltado en Google Cloud.](/help/connections/assets/home/select-add-provider.png)
 
@@ -482,11 +483,11 @@ Al crear un proveedor, deberá proporcionar la siguiente información:
 | Proveedor habilitado | Un booleano que determina si el proveedor está habilitado o deshabilitado. |
 | Asignación de atributos | Las asignaciones que deben coincidir con los roles. Esta información ya está presente. |
 
-Después de crear el proveedor, debe crear una directiva IAM para permitir que las identidades del grupo de identidad de carga de trabajo suplanten a la cuenta de servicio. Seleccione **Conceder acceso** para abrir el cuadro de diálogo Conceder acceso a la cuenta de servicio.
+Después de crear el proveedor, debe crear una directiva IAM para permitir que las identidades del grupo de identidad de carga de trabajo suplanten a la cuenta de servicio. Select **Conceder acceso** para abrir el cuadro de diálogo Conceder acceso a la cuenta de servicio.
 
-En el cuadro de diálogo, seleccione **Conceder acceso mediante la suplantación de cuenta de servicio**. En la sección **Seleccionar principales**, tendrá que crear sus asignaciones de atributos.
+En el cuadro de diálogo, seleccione **Conceder acceso mediante la suplantación de cuenta de servicio**. En la sección **principales de Select**, tendrá que crear sus asignaciones de atributos.
 
-Seleccione **aws_role** y agregue `arn:aws:sts::AWSAccountID:assumed-role/AWSRoleName` como valor, sustituyendo `AWSAccountID` y `AWSRoleName` por los valores proporcionados anteriormente.
+Select **aws_role** y agregue `arn:aws:sts::AWSAccountID:assumed-role/AWSRoleName` como valor, sustituyendo `AWSAccountID` y `AWSRoleName` por los valores proporcionados anteriormente.
 
 ![Se muestra el cuadro de diálogo Conceder acceso.](/help/connections/assets/home/aws-role.png)
 
